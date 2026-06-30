@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hi Michael!</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    height:100vh; display:flex; align-items:center; justify-content:center;
+    font-family:'Segoe UI',system-ui,sans-serif;
+    background:linear-gradient(-45deg,#1e3c72,#2a5298,#6a11cb,#2575fc);
+    background-size:400% 400%; animation:grad 12s ease infinite;
+    color:#fff; text-align:center; overflow:hidden;
+  }
+  @keyframes grad { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+  h1 { font-size:clamp(2.5rem,10vw,6rem); animation:pop 1s ease; }
+  p { font-size:clamp(1rem,3vw,1.5rem); margin-top:1rem; opacity:.9; }
+  .wave { display:inline-block; animation:wave 2s infinite; transform-origin:70% 70%; }
+  @keyframes wave { 0%,60%,100%{transform:rotate(0)} 10%{transform:rotate(14deg)} 20%{transform:rotate(-8deg)} 30%{transform:rotate(14deg)} 40%{transform:rotate(-4deg)} 50%{transform:rotate(10deg)} }
+  @keyframes pop { from{transform:scale(.5);opacity:0} to{transform:scale(1);opacity:1} }
+</style>
+</head>
+<body>
+  <div>
+    <h1>Hi Michael! <span class="wave">&#128075;</span></h1>
+    <p>Welcome &mdash; this page was built and deployed for you. &#128640;</p>
+  </div>
+</body>
+</html>
